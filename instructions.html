@@ -26,26 +26,49 @@
         .step-card { transition: all 0.3s ease; border-right: 4px solid transparent; }
         .step-card:hover { transform: translateX(-5px); border-right-color: #d4af37; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
         .timeline-line { position: absolute; right: 24px; top: 0; bottom: 0; width: 2px; background: #e2e8f0; z-index: 0; }
+        
+        /* Print Styles */
+        @media print {
+            body { background: white !important; color: black !important; }
+            nav, .no-print, footer, a[href]::after { display: none !important; }
+            .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+            .step-card, .bg-white { box-shadow: none !important; border: 1px solid #ddd !important; break-inside: avoid; page-break-inside: avoid; }
+            .bg-gradient-to-br, header { background: white !important; color: black !important; padding: 20px 0 !important; }
+            h1, h2, h3, h4 { color: black !important; }
+            .text-gray-300, .text-gray-400 { color: #4b5563 !important; }
+            .gold-text { color: #000 !important; background: none !important; -webkit-text-fill-color: initial !important; }
+            .timeline-line { display: none !important; }
+            .absolute { position: static !important; display: block !important; margin-bottom: 10px; }
+            table { width: 100%; border-collapse: collapse; }
+            td, th { border: 1px solid #ccc; padding: 8px; }
+            .print-link::after { content: " (" attr(href) ")"; font-size: 0.8em; color: #666; }
+        }
+
         @media (max-width: 768px) { .timeline-line { display: none; } }
     </style>
 </head>
 <body class="text-gray-800 pb-20">
 
-    <!-- Navigation (Simplified for Subpage) -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 no-print">
         <div class="container mx-auto px-4 py-3 flex justify-between items-center">
             <a href="index.html" class="text-2xl font-black flex items-center gap-2 hover:opacity-80 transition">
                 <span class="gold-text">تساهيل</span>
                 <span class="text-brand-dark text-sm font-bold border-r border-brand-gold pr-2">Tsaheel</span>
             </a>
-            <a href="index.html#contact" class="bg-brand-primary text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-teal-700 transition">
-                العودة للرئيسية
-            </a>
+            <div class="flex gap-3">
+                <button onclick="window.print()" class="bg-brand-dark text-white px-4 py-2 rounded-full font-bold text-sm hover:bg-gray-800 transition flex items-center gap-2">
+                    <i class="fas fa-print"></i> طباعة / PDF
+                </button>
+                <a href="index.html#contact" class="bg-brand-primary text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-teal-700 transition hidden md:block">
+                    العودة للرئيسية
+                </a>
+            </div>
         </div>
     </nav>
 
     <!-- Header Section -->
-    <header class="bg-gradient-to-br from-brand-dark to-brand-navy text-white py-16 relative overflow-hidden">
+    <header class="bg-gradient-to-br from-brand-dark to-brand-navy text-white py-16 relative overflow-hidden no-print-bg">
         <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
         <div class="container mx-auto px-4 text-center relative z-10">
             <div class="inline-block bg-brand-gold/20 text-brand-gold px-4 py-1 rounded-full text-sm font-bold mb-4 border border-brand-gold/30">
@@ -187,7 +210,7 @@
             </div>
 
             <!-- Supplements & Labs -->
-            <div class="bg-gradient-to-l from-brand-dark to-brand-navy rounded-2xl shadow-xl p-8 text-white mb-8 relative overflow-hidden">
+            <div class="bg-gradient-to-l from-brand-dark to-brand-navy rounded-2xl shadow-xl p-8 text-white mb-8 relative overflow-hidden no-print-bg">
                 <div class="absolute top-0 left-0 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
                 <div class="relative z-10 grid md:grid-cols-2 gap-8">
                     <div>
@@ -225,7 +248,7 @@
     </div>
 
     <!-- Floating Action Button for WhatsApp -->
-    <a href="https://wa.me/966552011000" class="fixed bottom-6 left-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition z-50 flex items-center gap-2 group">
+    <a href="https://wa.me/966552011000" class="fixed bottom-6 left-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition z-50 flex items-center gap-2 group no-print">
         <i class="fab fa-whatsapp text-2xl"></i>
         <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap font-bold">استفسر عن التعليمات</span>
     </a>
