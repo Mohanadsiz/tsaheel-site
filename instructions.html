@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعليمات زراعة الشعر | تساهيل للخدمات العلاجية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Tajawal','sans-serif'] },
+                    colors: {
+                        brand: { dark:'#0a1128', navy:'#0f172a', primary:'#0d9488', gold:'#d4af37', cream:'#fdfbf7' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Tajawal', sans-serif; background-color: #f8fafc; }
+        .gold-text { background: linear-gradient(90deg, #d4af37, #f4d06f, #d4af37); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .step-card { transition: all 0.3s ease; border-right: 4px solid transparent; }
+        .step-card:hover { transform: translateX(-5px); border-right-color: #d4af37; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .timeline-line { position: absolute; right: 24px; top: 0; bottom: 0; width: 2px; background: #e2e8f0; z-index: 0; }
+        @media (max-width: 768px) { .timeline-line { display: none; } }
+    </style>
+</head>
+<body class="text-gray-800 pb-20">
+
+    <!-- Navigation (Simplified for Subpage) -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-black flex items-center gap-2 hover:opacity-80 transition">
+                <span class="gold-text">تساهيل</span>
+                <span class="text-brand-dark text-sm font-bold border-r border-brand-gold pr-2">Tsaheel</span>
+            </a>
+            <a href="index.html#contact" class="bg-brand-primary text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-teal-700 transition">
+                العودة للرئيسية
+            </a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-br from-brand-dark to-brand-navy text-white py-16 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="inline-block bg-brand-gold/20 text-brand-gold px-4 py-1 rounded-full text-sm font-bold mb-4 border border-brand-gold/30">
+                <i class="fas fa-user-md ml-2"></i> دليل المريض الشامل
+            </div>
+            <h1 class="text-4xl md:text-5xl font-black mb-4">تعليمات <span class="gold-text">زراعة الشعر</span></h1>
+            <p class="text-gray-300 max-w-2xl mx-auto text-lg">
+                التزامك بهذه التعليمات هو العامل الأهم لنجاح عمليتك والحصول على أفضل النتائج. يرجى قراءتها بعناية ومشاركتها مع مرافقك.
+            </p>
+        </div>
+    </header>
+
+    <!-- Content Container -->
+    <div class="container mx-auto px-4 -mt-10 relative z-20 max-w-4xl">
+        
+        <!-- Before Surgery Card -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-8 step-card relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-2 h-full bg-brand-primary"></div>
+            <div class="flex items-start gap-4 mb-6">
+                <div class="w-14 h-14 bg-brand-primary/10 rounded-full flex items-center justify-center shrink-0">
+                    <i class="fas fa-calendar-check text-2xl text-brand-primary"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-black text-brand-dark mb-2">✅ قبل عملية زراعة الشعر</h2>
+                    <p class="text-gray-500 text-sm">تحضيرات ضرورية لضمان سلامة العملية وكفاءة التخدير</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-4">
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-brand-primary mt-1"></i> <span>نوم جيد ليلة العملية وتناول وجبة مشبعة (لا تأتي صائماً).</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-brand-primary mt-1"></i> <span>تجنب المشروبات السكرية، الغازية، والأطعمة المالحة.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-brand-primary mt-1"></i> <span>إيقاف الكحول والمنبهات والفيتامينات قبل أسبوع.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-brand-primary mt-1"></i> <span>إيقاف الأسبرين ومميعات الدم قبل أسبوعين (بعد استشارة الطبيب).</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-brand-primary mt-1"></i> <span>ارتداء قميص بأزرار (يفضل عدم لبس ثوب أو تيشيرت ضيق).</span></li>
+                </ul>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start gap-2"><i class="fas fa-exclamation-triangle text-amber-500 mt-1"></i> <span>إبلاغنا فوراً عن أي أمراض مزمنة، معدية، أو فيروسات.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-allergies text-red-500 mt-1"></i> <span>الإفصاح عن أي حساسية تجاه أدوية أو أطعمة معينة.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-plane text-blue-500 mt-1"></i> <span>تفعيل التجوال الدولي إذا كنت قادماً من خارج المملكة.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-bed text-purple-500 mt-1"></i> <span>إحضار مخدة طيارة (وسادة رقبة) للنوم بعد العملية.</span></li>
+                </ul>
+            </div>
+
+            <!-- Tabby Note Box -->
+            <div class="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3">
+                <i class="fas fa-credit-card text-amber-600 text-xl mt-1"></i>
+                <div>
+                    <h4 class="font-bold text-amber-800 mb-1">ملاحظة هامة للدفع عبر تابي:</h4>
+                    <ul class="text-sm text-amber-700 space-y-1 list-disc list-inside">
+                        <li>رسوم تمويل تصل إلى 18.44٪ والتقسيط متاح حتى سنة.</li>
+                        <li><strong>يجب إتمام الطلب قبل العملية بأسبوع</strong> لتجنب تأخير الموعد.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post Op Timeline -->
+        <div class="relative pr-8 md:pr-12">
+            <div class="timeline-line hidden md:block"></div>
+            
+            <!-- First 10 Days -->
+            <div class="bg-white rounded-2xl shadow-lg p-6 mb-8 step-card relative">
+                <div class="absolute -right-[41px] md:-right-[57px] top-6 w-8 h-8 md:w-12 md:h-12 bg-brand-dark border-4 border-white rounded-full flex items-center justify-center text-white font-bold z-10 shadow-md">1</div>
+                <h3 class="text-xl font-bold text-brand-dark mb-4 flex items-center gap-2">
+                    <i class="fas fa-clock text-brand-primary"></i> أول 10 أيام بعد العملية
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 bg-gray-50 p-3 rounded-lg">
+                            <i class="fas fa-bed text-brand-primary mt-1"></i>
+                            <div><strong class="block text-gray-800">النوم:</strong> <span class="text-gray-600 text-sm">على الظهر فقط باستخدام المخدة الطيارة ومخدة صغيرة تحت الإبطين.</span></div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-gray-50 p-3 rounded-lg">
+                            <i class="fas fa-car text-brand-primary mt-1"></i>
+                            <div><strong class="block text-gray-800">السيارة:</strong> <span class="text-gray-600 text-sm">انتبه من اصطدام الرأس بالباب أو السقف عند الركوب والنزول.</span></div>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 bg-gray-50 p-3 rounded-lg">
+                            <i class="fas fa-pray text-brand-primary mt-1"></i>
+                            <div><strong class="block text-gray-800">الصلاة:</strong> <span class="text-gray-600 text-sm">صلِّ جالساً، وامسح الرأس برفق شديد أثناء الوضوء.</span></div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-gray-50 p-3 rounded-lg">
+                            <i class="fas fa-mobile-alt text-brand-primary mt-1"></i>
+                            <div><strong class="block text-gray-800">استخدام الجوال:</strong> <span class="text-gray-600 text-sm">ارفع الجوال لمستوى العين ولا تنزل رأسك للأسفل لمنع نزول التخدير للوجه.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Washing Instructions -->
+            <div class="bg-white rounded-2xl shadow-lg p-6 mb-8 step-card relative">
+                <div class="absolute -right-[41px] md:-right-[57px] top-6 w-8 h-8 md:w-12 md:h-12 bg-brand-primary border-4 border-white rounded-full flex items-center justify-center text-white font-bold z-10 shadow-md">2</div>
+                <h3 class="text-xl font-bold text-brand-dark mb-4 flex items-center gap-2">
+                    <i class="fas fa-shower text-brand-primary"></i> طريقة الغسيل (اليوم 3 إلى 13)
+                </h3>
+                <div class="bg-blue-50 rounded-xl p-5 border border-blue-100">
+                    <ol class="space-y-4 relative border-r-2 border-blue-200 mr-3 pr-6">
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">1</span> ضع اللوشن الأبيض على المنطقة المزروعة بالتربيت فقط.</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">2</span> افرك المنطقة المانحة (الخلفية) بشكل طبيعي.</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">3</span> اترك اللوشن لمدة 20 دقيقة.</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">4</span> اشطف بماء دافئ باستخدام بخاخ أو تدفق ماء خفيف جداً.</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">5</span> اغسل بالشامبو الطبي بنفس الطريقة اللطيفة.</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">6</span> جفف بالتربيت بمنشفة ناعمة (ممنوع الفرك).</li>
+                        <li class="relative"><span class="absolute -right-[31px] top-1 w-5 h-5 bg-brand-primary text-white text-xs rounded-full flex items-center justify-center">7</span> كرر الغسيل يومياً حتى اليوم الثالث عشر.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Month 1 & Return to Activities -->
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white rounded-2xl shadow-lg p-6 step-card relative">
+                    <div class="absolute -right-[41px] md:-right-[57px] top-6 w-8 h-8 md:w-12 md:h-12 bg-brand-gold border-4 border-white rounded-full flex items-center justify-center text-brand-dark font-bold z-10 shadow-md">3</div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-3">من اليوم 14 لشهر الأول</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li class="flex items-center gap-2"><i class="fas fa-times-circle text-red-400"></i> أوقف اللوشن الأبيض.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> استمر بالشامبو الطبي ودلك فروة الرأس 5 دقائق.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> أزل القشور بلطف بالشاش من الخلف للأمام.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> مسموح: الشماغ، الطاقية، الصلاة والسجود الطبيعي.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg p-6 step-card relative">
+                    <div class="absolute -right-[41px] md:-right-[57px] top-6 w-8 h-8 md:w-12 md:h-12 bg-brand-dark border-4 border-white rounded-full flex items-center justify-center text-white font-bold z-10 shadow-md">4</div>
+                    <h3 class="text-lg font-bold text-brand-dark mb-3">متى ترجع للأنشطة؟</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-right">
+                            <tbody class="divide-y divide-gray-100">
+                                <tr><td class="py-2 font-medium text-gray-600">الجماع</td><td class="py-2 text-brand-primary font-bold">بعد 13 يوم</td></tr>
+                                <tr><td class="py-2 font-medium text-gray-600">الرياضة والسباحة</td><td class="py-2 text-brand-primary font-bold">بعد 6 أسابيع</td></tr>
+                                <tr><td class="py-2 font-medium text-gray-600">صبغ الشعر</td><td class="py-2 text-brand-primary font-bold">بعد 3 أشهر</td></tr>
+                                <tr><td class="py-2 font-medium text-gray-600">الحلاقة بالمقص</td><td class="py-2 text-brand-primary font-bold">بعد 6 أشهر</td></tr>
+                                <tr><td class="py-2 font-medium text-gray-600">الحلاقة بالموس</td><td class="py-2 text-brand-primary font-bold">بعد سنة</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Supplements & Labs -->
+            <div class="bg-gradient-to-l from-brand-dark to-brand-navy rounded-2xl shadow-xl p-8 text-white mb-8 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+                <div class="relative z-10 grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-brand-gold mb-4 flex items-center gap-2"><i class="fas fa-capsules"></i> المكملات (بعد شهر)</h3>
+                        <ul class="space-y-3 text-gray-200">
+                            <li class="flex items-start gap-2"><span class="bg-brand-primary/20 px-2 py-0.5 rounded text-brand-goldLight text-xs mt-1">يومياً</span> حبتان بيورين (من أي صيدلية) لمدة سنة.</li>
+                            <li class="flex items-start gap-2"><span class="bg-brand-primary/20 px-2 py-0.5 rounded text-brand-goldLight text-xs mt-1">مستمر</span> استخدام الشامبو الطبيعي.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-brand-gold mb-4 flex items-center gap-2"><i class="fas fa-vial"></i> التحاليل المطلوبة</h3>
+                        <p class="text-gray-300 text-sm mb-3">نجاح النتيجة يعتمد على صحة الجسم الداخلية. يُنصح بإجراء باقة "الحفاظ على الشعر" من مختبرات البرج.</p>
+                        <div class="bg-white/10 rounded-lg p-3 border border-white/20 flex justify-between items-center">
+                            <div>
+                                <div class="font-bold">كود الخصم: <span class="text-brand-gold text-lg tracking-wider">THP2</span></div>
+                                <div class="text-xs text-gray-400">السعر: 299 ريال (جميع الفروع)</div>
+                            </div>
+                            <i class="fas fa-qrcode text-3xl text-white/50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Important Note Footer -->
+            <div class="bg-amber-50 border-r-4 border-amber-500 rounded-xl p-6 text-center md:text-right shadow-sm">
+                <h4 class="font-black text-amber-800 text-lg mb-2 flex items-center justify-center md:justify-start gap-2">
+                    <i class="fas fa-lightbulb text-amber-500"></i> ملاحظة نجاح العملية
+                </h4>
+                <p class="text-gray-700 leading-relaxed">
+                    نجاح زراعة الشعر لا يعتمد على العملية فقط، بل يعتمد بشكل كبير على <strong class="text-brand-dark">التزامك بالتعليمات</strong>، والمتابعة الدورية، وإجراء التحاليل، وتعويض أي نقص في الفيتامينات. كلما كان التزامك أفضل، كانت فرصة الوصول لأفضل نتيجة أعلى بإذن الله.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Floating Action Button for WhatsApp -->
+    <a href="https://wa.me/966552011000" class="fixed bottom-6 left-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition z-50 flex items-center gap-2 group">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap font-bold">استفسر عن التعليمات</span>
+    </a>
+
+</body>
+</html>
